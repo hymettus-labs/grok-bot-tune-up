@@ -1,0 +1,1 @@
+Bot Tune-Up is a read-only health check for your Grok Bot setup that finds potential places for improvement across storage, backups, routines, connected apps, skills, memory, prompts, and usage. It changes nothing until you approve an item with an explicit yes and its short name.
