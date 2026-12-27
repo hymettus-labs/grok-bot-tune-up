@@ -1,5 +1,12 @@
 # Changelog
 
+- **v2.2.2 (2026-12-27):** Approval now needs an explicit yes, approve, or apply plus one or more short names from the report, for example `yes repair-backup` or `apply repair-backup`. A question, walk-through request, or bare short name is not approval; the bot explains the item and asks for the yes.
+- **v2.2.2 path checks:** cited paths are verified with `os.path.lexists` and checked with `os.path.islink`. Broken symlinks and symlink loops are reported as their own findings. A symlink is followed only when its target stays inside the checked folder and is not a secret, key, or recovery file. Permission-denied paths are marked `not readable (permission denied)`, and pipes, sockets, and devices are listed as `special file, not read`.
+- **v2.2.2 injection scan:** the untrusted-data rule and the injection scan now include transcripts, bot profiles, and tool outputs, and the scan flags disguised text (zero-width, bidi, look-alike, or encoded).
+- **v2.2.2 backup tie-break:** an intentionally excluded path stays excluded. Otherwise, when buckets overlap, irreplaceability wins, even for a file over the backup size limit.
+- **v2.2.2 report polish:** a verdict for 3 or more "worth fixing soon" items, a single-bot scope example in the paste prompt, escaped odd file names, a calm line for empty areas, and a stable tie-break when two items have the same impact.
+- **v2.2.2 release files:** `SHA256SUMS.sha256` is part of this release, the README file list matches the published files, the template pointer says the dedicated bot template is coming soon, and the short public description is in `PUBLIC-DESCRIPTION.txt`.
+
 - **v2.2.1 (2026-12-26):** Urgent-opener rule, from the seeded-bug sandbox stress test: "nothing broken or urgent" (or any calm "nothing urgent" opener) is reserved strictly for when zero High-severity security/exposure findings (such as exposed plain-text tokens/secrets or active prompt-injection overrides) and zero broken-system items exist; whenever any such finding exists, line 1 opens with an explicit urgent headline (for example, "1 urgent security item to fix first — 2 more worth tidying.").
 - **v2.2.1 word-count buffer:** the Short-First chat summary now targets about 140–165 words, with the hard cap kept at 180 words or fewer, so replies stay under 180 words.
 - **v2.2.1 length fix:** tightened the charter and paste prompt under Grok Bot's 20,000-character description limit so trailing sections cannot be silently truncated.
