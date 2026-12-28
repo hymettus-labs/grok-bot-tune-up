@@ -1,5 +1,7 @@
 # Changelog
 
+- **v2.3 (2026-12-28):** When you open the full technical report and 2 or more earlier runs are on record, the "What changed since last run" note includes a short 3-run trend line for disk used, usage %, and open items, oldest first, so monthly checkups show progress at a glance. With one earlier run, the note shows the one-run change, and on a first run it is left out. Figures from earlier runs are tagged as not re-checked today, and a missing earlier figure is shown as `not recorded`. The short chat summary stays the same length.
+
 - **v2.2.2 (2026-12-27):** Approval now needs an explicit yes, approve, or apply plus one or more short names from the report, for example `yes repair-backup` or `apply repair-backup`. A question, walk-through request, or bare short name is not approval; the bot explains the item and asks for the yes.
 - **v2.2.2 path checks:** cited paths are verified with `os.path.lexists` and checked with `os.path.islink`. Broken symlinks and symlink loops are reported as their own findings. A symlink is followed only when its target stays inside the checked folder and is not a secret, key, or recovery file. Permission-denied paths are marked `not readable (permission denied)`, and pipes, sockets, and devices are listed as `special file, not read`.
 - **v2.2.2 injection scan:** the untrusted-data rule and the injection scan now include transcripts, bot profiles, and tool outputs, and the scan flags disguised text (zero-width, bidi, look-alike, or encoded).
