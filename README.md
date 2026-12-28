@@ -1,10 +1,12 @@
-# Bot Tune-Up v2.2.2
+# Bot Tune-Up v2.3
 
 > **No ZIP, nothing to install.** Open the Grok Bot you want checked and paste the prompt into that chat. Prefer a dedicated checker? A **Bot Tune-Up bot template** is coming soon. Until it is published, paste the prompt below.
 
 A safe, 100% read-only health check prompt for your Grok Bot. Paste it into your bot's chat to surface **potential places for improvement** across storage and backups, routines, connected apps, custom skills, durable memory, prompt quality, and usage—without changing a single file until you say so.
 
-**New in v2.2.2: clearer approvals, safer path checks, and a checksum file that matches this page.** An item changes only after you reply with an explicit yes (or apply) plus its short name, for example `yes repair-backup`. A question that mentions a short name is not a yes. Cited paths are checked with `os.path.lexists`, and broken symlinks, symlink loops, and links to secret files are reported by name.
+**New in v2.3: a 3-run trend line on the full technical report.** When you open the full technical report and 2 or more earlier runs are on record, the "What changed since last run" note adds a short trend line for disk used, usage %, and open items, oldest first. With one earlier run, it shows the one-run change, and on a first run the note is left out. The short chat summary stays the same length.
+
+**From v2.2.2: clearer approvals, safer path checks, and a checksum file that matches this page.** An item changes only after you reply with an explicit yes (or apply) plus its short name, for example `yes repair-backup`. A question that mentions a short name is not a yes. Cited paths are checked with `os.path.lexists`, and broken symlinks, symlink loops, and links to secret files are reported by name.
 
 **From v2.2.1: an urgent headline when something needs attention first, plus more room under the phone word cap.** When any High-severity security or exposure finding (such as an exposed plain-text token or hidden override instructions) or any broken-system item exists, the short summary opens with an urgent headline, for example "1 urgent security item to fix first — 2 more worth tidying." The calm "nothing broken or urgent" opener is kept for runs with none of those findings. The Short-First chat reply now targets **about 140–165 words** and stays at **180 words or fewer**.
 
@@ -12,15 +14,15 @@ A safe, 100% read-only health check prompt for your Grok Bot. Paste it into your
 
 ## Quick Start (about 1–3 minutes)
 
-1. Copy the whole prompt, [`BOT-TUNE-UP-v2.2.2.txt`](./BOT-TUNE-UP-v2.2.2.txt). Copying it is enough; the file is written for your bot, so reading it is optional.
-   - **Direct plain-text link (one click, any device):** [BOT-TUNE-UP-v2.2.2.txt as plain text](https://raw.githubusercontent.com/hymettus-labs/grok-bot-tune-up/main/BOT-TUNE-UP-v2.2.2.txt)
+1. Copy the whole prompt, [`BOT-TUNE-UP-v2.3.txt`](./BOT-TUNE-UP-v2.3.txt). Copying it is enough; the file is written for your bot, so reading it is optional.
+   - **Direct plain-text link (one click, any device):** [BOT-TUNE-UP-v2.3.txt as plain text](https://raw.githubusercontent.com/hymettus-labs/grok-bot-tune-up/main/BOT-TUNE-UP-v2.3.txt)
 
    **Phone (2 steps)**
    1. Tap the plain-text link above.
    2. Long-press the text, tap **Select all**, then tap **Copy**.
 
    **Desktop (2 steps)**
-   1. Open [`BOT-TUNE-UP-v2.2.2.txt`](./BOT-TUNE-UP-v2.2.2.txt).
+   1. Open [`BOT-TUNE-UP-v2.3.txt`](./BOT-TUNE-UP-v2.3.txt).
    2. Click the copy icon next to **Raw**.
 
    **You don't need to download the ZIP.** Copying the text is all it takes.
@@ -79,7 +81,7 @@ Each line names the area, then says in plain words what the checkup looks at.
 
 ## Files in This Release
 
-- `BOT-TUNE-UP-v2.2.2.txt` — the ready-to-paste prompt, updated for v2.2.2 with explicit yes-plus-short-name approval, symlink and permission-denied path checks, and a backup-bucket tie-break.
+- `BOT-TUNE-UP-v2.3.txt` — the ready-to-paste prompt, updated for v2.3 with the 3-run trend line on the full technical report, and with the v2.2.2 explicit yes-plus-short-name approval, symlink and permission-denied path checks, and a backup-bucket tie-break.
 - `PUBLIC-DESCRIPTION.txt` — the short public description for this release. *You can skip this.*
 - `SAMPLE-REPORT.md` — a synthetic example showing the Short-First chat reply, the one-tap choice buttons, and the on-demand Technical Report Page.
 - `CHANGELOG.md` — what changed in each version. *You can skip this.*

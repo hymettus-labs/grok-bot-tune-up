@@ -1,4 +1,4 @@
-# Sample Bot Tune-Up v2.2.2 Report (Synthetic Example)
+# Sample Bot Tune-Up v2.3 Report (Synthetic Example)
 
 Every bot name, folder path, routine name, and count below is a synthetic example showing how the **Short-First** chat reply, the one-tap choice buttons, and the on-demand technical report look in practice.
 
@@ -35,9 +35,10 @@ Nothing changes unless you say yes.
 
 ## 2. On-Demand Technical Report Page Preview (`details`)
 
-Opened only when you tap **Open the full technical report** or reply `details`. On repeat runs, the Page opens with a short **What changed since last run** callout at the top.
+Opened only when you tap **Open the full technical report** or reply `details`. On repeat runs, the Page opens with a short **What changed since last run** callout at the top. When 2 or more earlier runs are on record, the callout adds a **3-run trend** line, oldest first. Figures taken from earlier runs carry a tag saying they were not re-checked today.
 
 > **What changed since last run:** 1 expired reminder cleaned up · 0 new routines added · weekly usage 28.0% → 26.4%.
+> **3-run trend:** disk used 61% (from 2026-11-01 09:00 PT run; not re-checked today) → 60% (from 2026-12-01 09:00 PT run; not re-checked today) → 58% · usage 29.1% (from 2026-11-01 09:00 PT run; not re-checked today) → 28.0% (from 2026-12-01 09:00 PT run; not re-checked today) → 26.4% · open items 5 (from 2026-11-01 09:00 PT run; not re-checked today) → 4 (from 2026-12-01 09:00 PT run; not re-checked today) → 3.
 
 | Rank | Short name | Impact | Owner | What was found | Optional next step |
 |---|---|---|---|---|---|
